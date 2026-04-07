@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrada al Cybercafé - Pantalla 2</title>
+    <link rel="stylesheet" href="/diseno.css">
+    <link rel="stylesheet" href="/botones.css">
+    <link rel="stylesheet" href="../css/pantallas.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="./js/main.js" defer></script>
+</head>
+<body class="nivel-1 pantalla-activa">
+    <div class="container">
+        <header role="banner">
+            <div class="header-content">
+                <h1><span class="neon-text">ENTRADA</span> <span class="neon-text-alt">AL CYBERCAFÉ</span></h1>
+                <div class="header-info">
+                    <time datetime="22:30" class="hora-actual">22:30</time>
+                    <span class="nivel-indicator">Nivel 1/3</span>
+                </div>
+            </div>
+           <nav aria-label="Ruta de navegación" class="breadcrumb-nav">
+    <a href="/inicio1.html" class="btn-pixel" itemprop="item">
+        <span itemprop="name">Ir a inicio</span>
+        <meta itemprop="position" content="1">
+    </a>
+</nav>
+        </header>
+
+        <main class="contenido-principal">
+            <!-- Sección de escenario con imagen -->
+            <section class="escenario" aria-labelledby="escenario-title">
+                <div class="escenario-header">
+                    <h2 id="escenario-title" class="titulo-seccion">
+                        <i class="fas fa-door-open"></i> Cybercafé "Fusión Digital"
+                    </h2>
+                    <div class="indicador-riesgo">
+                        <span class="riesgo-bajo">Riesgo: Bajo</span>
+                    </div>
+                </div>
+                
+                <figure class="imagen-escenario" role="figure" aria-labelledby="fig-caption-1">
+                    <picture>
+                        <!-- Para imágenes reales, reemplaza con tus archivos -->
+                        <source media="(min-width: 1200px)" srcset="/imagenes/fusiondigital.png">
+                        <source media="(min-width: 768px)" srcset="/imagenes/fusiondigital.png">
+                        <img src="/imagenes/fusiondigital.png" 
+                             alt="Vista interior del cybercafé con filas de computadoras antiguas, luces de neón parpadeantes y posters de películas de los 80 en las paredes" 
+                             class="img-escenario img-responsive">
+                    </picture>
+                    <figcaption id="fig-caption-1" class="figcaption-detallada">
+                        <p><strong>Fig. 1:</strong> Interior del Cybercafé "Fusión Digital". Observa las <em>luces de secuencia</em> en el techo y el <em>hombre sospechoso</em> en la esquina.</p>
+                    </figcaption>
+                </figure>
+                
+                <article class="descripcion-escenario">
+                    <div class="audio-ambiental" role="region" aria-label="Ambiente sonoro">
+                        <div class="audio-indicator">
+                            <i class="fas fa-volume-up"></i> Ambiente activo
+                        </div>
+                        <p class="audio-desc">Zumbido de 12 monitores CRT, teclados mecánicos, música synthwave baja</p>
+                    </div>
+                    
+                    <div class="narrativa">
+                        <p>Las <strong>puertas automáticas</strong> se abren con un <em>siseo neumático característico</em>. Un aire denso te golpea - mezcla de <mark>ozono de monitores</mark>, pizza fría de Pepperoni™ y el sudor de una docena de adolescentes que llevan 6 horas seguidas.</p>
+                        
+                        <p>El <strong>zumbido constante</strong> de los monitores CRT crea una sinfonía electrónica. A tu izquierda, tras el mostrador de formica desgastada, <strong>Ricky</strong> - dueño y ex-programador - hojea una revista de informática con mirada cansada.</p>
+                        
+                        <blockquote class="dialogo-npc" cite="Ricky, el dueño">
+                            "Ey, NeoByte. Ese tipo de la esquina... preguntó por ti hace 20 minutos. Tenía pinta de <em>SSD</em>. Cuidado."
+                            <footer>- Ricky, en voz baja</footer>
+                        </blockquote>
+                        
+                        <p>A tu derecha, <strong>filas de Amigas 500 y PCs XT</strong> muestran desde código ensamblador hasta <abbr title="Multi-User Dungeon">MUDs</abbr> de texto. En la tercera cabina, tu estación habitual: tu <strong>Amiga 500</strong> con la calcomanía "Hack the Planet!".</p>
+                    </div>
+                    
+                    <aside class="elementos-destacados" role="complementary">
+                        <h3 class="subtitulo-destacado">
+                            <i class="fas fa-search-plus"></i> Elementos Interactivos Detectados:
+                        </h3>
+                        <div class="elementos-grid">
+                            <div class="elemento-item" role="listitem">
+                                <span class="elemento-icono"><i class="fas fa-user-tie"></i></span>
+                                <div class="elemento-info">
+                                    <h4>Hombre sospechoso</h4>
+                                    <p>Gabardina beige, mira discretamente. Posible agente SSD.</p>
+                                    <span class="elemento-estado estado-alerta">¡ALERTA!</span>
+                                </div>
+                            </div>
+                            
+                            <div class="elemento-item" role="listitem">
+                                <span class="elemento-icono"><i class="fas fa-desktop"></i></span>
+                                <div class="elemento-info">
+                                    <h4>Tu computadora</h4>
+                                    <p>Amiga 500, encendida. Mensaje BBS parpadeante.</p>
+                                    <span class="elemento-estado estado-activo">ACTIVA</span>
+                                </div>
+                            </div>
+                            
+                            <div class="elemento-item" role="listitem">
+                                <span class="elemento-icono"><i class="fas fa-gamepad"></i></span>
+                                <div class="elemento-info">
+                                    <h4>Arcade "OutRun"</h4>
+                                    <p>Modo mantenimiento. Pantalla pide código.</p>
+                                    <span class="elemento-estado estado-investigar">INVESTIGAR</span>
+                                </div>
+                            </div>
+                            
+                            <div class="elemento-item" role="listitem">
+                                <span class="elemento-icono"><i class="fas fa-restroom"></i></span>
+                                <div class="elemento-info">
+                                    <h4>Baño</h4>
+                                    <p>Cartel "Fuera de servicio". Grafiti en la puerta.</p>
+                                    <span class="elemento-estado estado-sospechoso">SOSPECHOSO</span>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                    
+                    <div class="pista-oculta" role="alert" aria-live="polite">
+                        <details>
+                            <summary class="pista-summary">
+                                <i class="fas fa-eye"></i> <strong>Pista Visual Detectada</strong> (click para expandir)
+                            </summary>
+                            <div class="pista-content">
+                                <div class="pista-header">
+                                    <h4><i class="fas fa-lightbulb"></i> Patrón de Luces</h4>
+                                    <span class="pista-dificultad">Dificultad: Fácil</span>
+                                </div>
+                                <p>Las luces de neón en el techo parpadean en una secuencia repetitiva:</p>
+                                <div class="codigo-pista">
+                                    <code>3 - 1 - 4 - 2</code>
+                                    <span class="codigo-desc">(Cada número representa la posición de la luz)</span>
+                                </div>
+                                <p class="pista-nota"><em>Nota: Anota este código. Podría ser útil para algo más que iluminación...</em></p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Estado de misión -->
+            <section class="estado-mision" aria-label="Estado actual de la misión">
+    <h2 class="titulo-seccion">
+        <i class="fas fa-clipboard-check"></i> Estado de la Misión
+    </h2>
+
+    <table class="tabla-progreso" role="table" aria-label="Progreso de objetivos">
+        <caption class="sr-only">Tabla de progreso de objetivos de misión</caption>
+        <thead>
+            <tr>
+                <th scope="col" class="col-objetivo">Objetivo</th>
+                <th scope="col" class="col-estado">Estado</th>
+                <th scope="col" class="col-pista">Pista / Ubicación</th>
+                <th scope="col" class="col-progreso">Progreso</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <div class="objetivo-info">
+                        <span class="objetivo-titulo">Contactar con MenteMaestra</span>
+                        <span class="objetivo-desc">Establecer comunicación segura</span>
+                    </div>
+                </td>
+                <td><span class="estado-badge estado-pendiente">PENDIENTE</span></td>
+                <td>Sistema BBS local</td>
+                <td>
+                    <div class="barra-progreso">
+                        <div class="barra-fill" style="width: 20%;"></div>
+                        <span class="barra-texto">20%</span>
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <div class="objetivo-info">
+                        <span class="objetivo-titulo">Localizar disco azul</span>
+                        <span class="objetivo-desc">Fragmento 1/3 del código</span>
+                    </div>
+                </td>
+                <td><span class="estado-badge estado-investigando">INVESTIGANDO</span></td>
+                <td>Estanterías tras mostrador</td>
+                <td>
+                    <div class="barra-progreso">
+                        <div class="barra-fill" style="width: 40%;"></div>
+                        <span class="barra-texto">40%</span>
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <div class="objetivo-info">
+                        <span class="objetivo-titulo">Descifrar primer código</span>
+                        <span class="objetivo-desc">Secuencia de seguridad</span>
+                    </div>
+                </td>
+                <td><span class="estado-badge estado-completado">¡COMPLETADO!</span></td>
+                <td>Luces: 3-1-4-2</td>
+                <td>
+                    <div class="barra-progreso">
+                        <div class="barra-fill" style="width: 100%;"></div>
+                        <span class="barra-texto">100%</span>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4" class="tabla-footer">
+                    <i class="fas fa-info-circle"></i> Objetivos activos: 2 | Completados: 1 | Fallados: 0
+                </td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <div class="mision-tiempo">
+        <h3><i class="fas fa-clock"></i> Tiempo Restante</h3>
+        <div class="reloj-countdown">
+            <div class="reloj-digital">
+                <span class="reloj-horas">01</span>:<span class="reloj-minutos">30</span>:<span class="reloj-segundos">00</span>
+            </div>
+            <p class="reloj-nota">Hora límite: <time datetime="24:00">24:00</time> hrs</p>
+        </div>
+    </div>
+</section>
+
+
+            <!-- Decisiones del jugador -->
+            <section class="decisiones" aria-labelledby="decisiones-title">
+                <div class="decisiones-header">
+                    <h2 id="decisiones-title" class="titulo-seccion">
+                        <i class="fas fa-crosshairs"></i> Toma de Decisiones
+                    </h2>
+                    <div class="contador-decision">
+                        Decisiones tomadas: <strong>1</strong>/15
+                    </div>
+                </div>
+                
+                <div class="instruccion-decision">
+                    <p><i class="fas fa-exclamation-circle"></i> <strong>¡Atención!</strong> Elige una opción. Cada decisión afecta el rumbo de la misión.</p>
+                </div>
+                
+                <!-- ================= Página 2 ================= -->
+<section class="pagina-2">
+
+    <h2 class="titulo-seccion">Decisión crítica</h2>
+
+    <div class="botones-navegacion">
+            <!--rucky-->
+        <button id="opcion1" class="btn-pixel opcion-principal" aria-describedby="desc-opcion1">
+         class="btn-pixel opcion-principal" aria-describedby="desc-opcion1">
+            <h4><i class="fas fa-comments"></i> Hablar con Ricky</h4>
+            <p id="desc-opcion1">El dueño podría saber algo sobre el agente SSD.</p>
+            <span class="tag facil">Fácil · Diplomacia · 5 min</span>
+        </a>
+            <!--ordenador-->
+        <button id="opcion2" class="btn-pixel opcion-principal" aria-describedby="desc-opcion2">
+            <h4><i class="fas fa-terminal"></i> Ir a tu computadora</h4>
+            <p id="desc-opcion2">Revisar el BBS y contactar con MenteMaestra.</p>
+            <span class="tag media">Media · Hacking · 10 min</span>
+        </a>
+            <!-- <a href="sala5.html" -->
+        <button id="opcion3" class="btn-pixel opcion-secundaria" aria-describedby="desc-opcion3">
+            <h4><i class="fas fa-search"></i> Inspeccionar la sala</h4>
+            <p id="desc-opcion3">Buscar pistas físicas y objetos sospechosos.</p>
+            <span class="tag media">Media · Exploración · 15 min</span>
+        </a>
+<!--arcade-->
+        <button id="opcion4" class="btn-pixel opcion-alternativa" aria-describedby="desc-opcion4">
+            <h4><i class="fas fa-gamepad"></i> Probar el arcade</h4>
+            <p id="desc-opcion4">El arcade pide un código. Nada es casual.</p>
+            <span class="tag dificil">Difícil · Intuición · 8 min</span>
+        </a>
+
+    </div>
+
+    <div class="consejo-estrategico">
+        <h3><i class="fas fa-chess-knight"></i> Consejo estratégico</h3>
+        <p>
+            Hablar con Ricky es seguro, pero contactar con <strong>MenteMaestra</strong>
+            puede darte una ventaja decisiva.
+        </p>
+    </div>
+
+</section>
+
+
+            <!-- Información técnica -->
+            <section class="meta-info" aria-label="Información técnica de la pantalla">
+                <details class="meta-detalles">
+                    <summary class="meta-summary">
+                        <i class="fas fa-code"></i> Información Técnica y Metadatos
+                    </summary>
+                    <div class="meta-content">
+                        <div class="meta-grid">
+                            <div class="meta-col">
+                                <h4><i class="fas fa-tags"></i> Etiquetas HTML Usadas</h4>
+                                <div class="etiquetas-container">
+                                    <code class="etiqueta-semantica">&lt;header&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;nav&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;main&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;section&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;article&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;aside&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;figure&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;figcaption&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;picture&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;details&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;summary&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;table&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;blockquote&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;time&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;abbr&gt;</code>
+                                    <code class="etiqueta-semantica">&lt;mark&gt;</code>
+                                </div>
+                            </div>
+                            
+                            <div class="meta-col">
+                                <h4><i class="fas fa-css3-alt"></i> Selectores CSS Implementados</h4>
+                                <table class="tabla-selectores">
+                                    <tr>
+                                        <th>Tipo</th>
+                                        <th>Ejemplo</th>
+                                        <th>Propósito</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Clase</td>
+                                        <td><code>.btn-decision</code></td>
+                                        <td>Estilizar botones de decisión</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ID</td>
+                                        <td><code>#escenario-title</code></td>
+                                        <td>Título único de escenario</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Atributo</td>
+                                        <td><code>[role="button"]</code></td>
+                                        <td>Elementos interactivos</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Pseudo-clase</td>
+                                        <td><code>:hover</code></td>
+                                        <td>Efectos al pasar ratón</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            
+                            <div class="meta-col">
+                                <h4><i class="fas fa-layer-group"></i> Estructura de Niveles</h4>
+                                <ol class="lista-niveles">
+                                    <li class="nivel-actual">
+                                        <strong>Nivel 1: Cybercafé</strong>
+                                        <span>Pantalla 2/6</span>
+                                    </li>
+                                    <li>
+                                        <strong>Nivel 2: Red Oculta</strong>
+                                        <span>0/6 completadas</span>
+                                    </li>
+                                    <li>
+                                        <strong>Nivel 3: Final</strong>
+                                        <span>0/4 completadas</span>
+                                    </li>
+                                </ol>
+                            </div>
+                        </div>
+                        
+                        <div class="meta-nota">
+                            <i class="fas fa-laptop-code"></i>
+                            <p><strong>Nota técnica:</strong> Esta pantalla utiliza <mark>CSS Grid</mark> para el layout, <mark>Flexbox</mark> para alineación, y <mark>media queries</mark> para diseño responsive. Todas las imágenes usan el elemento <code>&lt;picture&gt;</code> para adaptabilidad.</p>
+                        </div>
+                    </div>
+                </details>
+            </section>
+        </main>
+
+        <footer class="pie-pagina" role="contentinfo">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4><i class="fas fa-map-marker-alt"></i> Ubicación Actual</h4>
+                    <address>
+                        Cybercafé "Fusión Digital"<br>
+                        Calle Tecnología, 1988<br>
+                        Distrito Silicon Valley Retro<br>
+                        <span class="footer-hora">Hora local: <time datetime="22:30">22:30</time></span>
+                    </address>
+                </div>
+                <br>
+                
+            
+            <div class="footer-navegacion">
+                <nav aria-label="Navegación secundaria">
+                    <a href="inicio1.html" class="btn-pixel">
+                        <i class="fas fa-home"></i> Volver al Inicio
+                    </a>
+                    <a href="#top" class="btn-pixel">
+                        <i class="fas fa-arrow-up"></i> Ir Arriba
+                    </a>
+                    <span class="footer-save">
+                        <i class="fas fa-save"></i> Último guardado: 22:30
+                    </span>
+                </nav>
+                </div>
+        </footer>
+    </div>
+
+    <div id="mensaje-juego"></div>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcade OutRun - Pantalla 6</title>
+    <link rel="stylesheet" href="/diseno.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="./js/main.js" defer></script>
+</head>
+<body class="nivel-1">
+    <div class="container">
+        <header role="banner">
+            <h1><span class="neon-text">ARCADE</span> <span class="neon-text-alt">OUTRUN</span></h1>
+            <p class="subtitulo">Elige qué código probar</p>
+        </header>
+
+        <main class="contenido-principal">
+            <section class="arcade-container">
+                <div class="maquina-arcade">
+                    <div class="pantalla-arcade">
+                        <div class="mensaje-arcade">
+                            <h3><i class="fas fa-lock"></i> MODO MANTENIMIENTO</h3>
+                            <p>Selecciona un código para probar:</p>
+                            
+                            <!-- Códigos como botones -->
+                            <div class="codigos-botones">
+                                <div class="codigo-visual">
+                                    <span class="slot">?</span>
+                                    <span class="slot">?</span>
+                                    <span class="slot">?</span>
+                                    <span class="slot">?</span>
+                                </div>
+                                <p class="instruccion">Haz clic en uno de los códigos abajo ↓</p>
+                            </div>
+                            
+                            <div class="info-arcade">
+                                <p><i class="fas fa-exclamation-triangle"></i> <strong>¡Atención!</strong> Solo 3 intentos posibles</p>
+                                <p><i class="fas fa-clock"></i> Cada intento consume 5 minutos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="pistas-disponibles">
+                    <h3><i class="fas fa-key"></i> Códigos encontrados:</h3>
+                    
+                    <div class="lista-codigos">
+                        <!-- Código 1 -->
+                        <div class="codigo-opcion">
+                            <h4>Código de luces</h4>
+                            <div class="codigo-numeros">3 - 1 - 4 - 2</div>
+                            <p>Patrón de luces del techo</p>
+                            <a href="paginaerrorArcade.html" class="btn-pixel">
+                                Probar este código
+                                <span class="riesgo">Riesgo: Alto</span>
+                            </a>
+                        </div>
+                        
+                        <!-- Código 2 -->
+                        <div class="codigo-opcion">
+                            <h4>Código invertido</h4>
+                            <div class="codigo-numeros">2 - 4 - 1 - 3</div>
+                            <p>Luces al revés (pista del archivo)</p>
+                            <a href="codigocorrecto9.html" class="btn-pixel">
+                                Probar este código
+                                <span class="riesgo">Riesgo: Alto</span>
+                            </a>
+                        </div>
+                        
+                        <!-- Código 3 -->
+                        <div class="codigo-opcion">
+                            <h4>Código de la silla</h4>
+                            <div class="codigo-numeros">9 - 2 - 6 - 5</div>
+                            <p>Encontrado bajo silla rota</p>
+                            <a href="paginaerroArcade2.html" class="btn-pixel">
+                                Probar este código
+                                <span class="riesgo">Riesgo: Alto</span>
+                            </a>
+                        </div>
+                        
+                        <!-- Código 4 -->
+                        <div class="codigo-opcion">
+                            <h4>Código del baño</h4>
+                            <div class="codigo-numeros">8 - 0 - 4 - 2</div>
+                            <p>"No usar hasta medianoche" - Ricky</p>
+                            <a href="paginaerrorArcade3.html" class="btn-pixel">
+                                Probar este código
+                                <span class="riesgo">¡PELIGRO!</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="consejo-importante">
+                        <h4><i class="fas fa-lightbulb"></i> Pista importante:</h4>
+                        <p>Recuerda el archivo "URGENTE.txt" en tu computadora: <strong>"El arcade necesita el código de luces invertido"</strong></p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="consecuencias">
+                <h3><i class="fas fa-balance-scale"></i> Consecuencias posibles:</h3>
+                <div class="tabla-consecuencias">
+                    <table>
+                        <tr>
+                            <th>Código correcto</th>
+                            <td>  Obtienes Fragmento 3</td>
+                        </tr>
+                        <tr>
+                            <th>Código incorrecto</th>
+                            <td>  Pierdes 5 minutos</td>
+                        </tr>
+                        <tr>
+                            <th>Código peligroso</th>
+                            <td> ¡Alarma y el agente corre!</td>
+                        </tr>
+                        <tr>
+                            <th>Sin intentos</th>
+                            <td>  Game Over</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+
+            <section class="opciones-alternativas">
+                <h3>¿No quieres arriesgarte?</h3>
+                <div class="opciones-seguras">
+                    <a href="ricky3.html" class="opcion-segura">
+                        <i class="fa fa-search"></i>
+                        <span>Volver con Ricky para más pistas</span>
+                    </a>
+                    
+                    <a href="sala5.html" class="opcion-segura">
+                        <i class="fas fa-search"></i>
+                        <span> "Buscar más códigos en la sala ></span>
+                    </a>
+                    
+                    <a href="entrada2.html" class="opcion-segura">
+                        <i class="fas fa-home"></i>
+                        <span>Regresar al centro del cybercafé</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="pie-pagina">
+            <div class="estado-actual">
+                <div class="estado-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <div class="estado-titulo">Tiempo</div>
+                        <div class="estado-valor">22:55 | 01:05 restante</div>
+                    </div>
+                </div>
+                
+                <div class="estado-item">
+                    <i class="fas fa-gamepad"></i>
+                    <div>
+                        <div class="estado-titulo">Arcade</div>
+                        <div class="estado-valor">Modo mantenimiento</div>
+                    </div>
+                </div>
+                
+                <div class="estado-item">
+                    <i class="fas fa-user-secret"></i>
+                    <div>
+                        <div class="estado-titulo">Agente</div>
+                        <div class="estado-valor">Observando</div>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="copyright">
+                Pantalla 6/16 | Elige sabiamente tu código
+            </p>
+        </footer>
+    </div>
+</body>
+</html>

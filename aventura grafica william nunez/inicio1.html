@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión en Neón: 1988 - Pantalla 1</title>
+    <link rel="stylesheet" href="/diseno.css">
+    <link rel="stylesheet" href="/botones.css"
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="./js/main.js" defer></script>
+</head>
+<body class="nivel-1">
+    <div class="container">
+        <header role="banner">
+            <h1><span class="neon-text">MISIÓN</span> <span class="neon-text-alt">EN NEÓN</span></h1>
+            <time datetime="1988" class="year-display">1988</time>
+        </header>
+
+        <main class="contenido-principal">
+            <section class="introduccion" aria-labelledby="intro-title">
+                <h2 id="intro-title" class="titulo-seccion">¡Bienvenido, Hacker!</h2>
+                <figure class="imagen-destacada">
+                    <picture>
+                        <source media="(min-width: 1200px)" srcset="/imagenes/cibercafe.png">
+                        <source media="(min-width: 768px)" srcset="/imagenes/cibercafe.png">
+                        <img src="/imagenes/cibercafe.png" alt="Cybercafé Fusión Digital con computadoras antiguas y luces de neón" class="img-responsive">
+                    </picture>
+                    <figcaption>El Cybercafé "Fusión Digital" - Tu misión comienza aquí</figcaption>
+                </figure>
+                
+                <article class="historia">
+                    <p><strong>Año 1988.</strong> Eres <em>NeoByte</em>, un hacker de élite. Acabas de recibir un mensaje urgente en el BBS:</p>
+                    <blockquote class="mensaje-urgente">
+                        "EL DISCO MAESTRO ESTÁ EN PELIGRO. Debes recuperarlo antes de medianoche. Encuéntrame en el cybercafé. - MenteMaestra"
+                    </blockquote>
+                    <p>Tu misión: infiltrarte en el cybercafé "Fusión Digital", encontrar los tres fragmentos de código y recuperar el disco antes que caiga en manos del <abbr title="Servicio Secreto Digital">SSD</abbr>.</p>
+                    
+                    <aside class="info-importante">
+                        <h3><i class="fas fa-exclamation-triangle"></i> ¡Atención!</h3>
+                        <p>Cada decisión cuenta. Elige sabiamente para desbloquear uno de los <mark>4 finales diferentes</mark>.</p>
+                    </aside>
+                </article>
+            </section>
+
+            <section class="estadisticas" aria-label="Estadísticas del juego">
+                <table class="tabla-estadisticas">
+                    <caption>Estadísticas de la Misión</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Elemento</th>
+                            <th scope="col">Estado</th>
+                            <th scope="col">Nivel</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Pantallas</td>
+                            <td><span class="estado-activo">17 disponibles</span></td>
+                            <td>3 niveles</td>
+                        </tr>
+                        <tr>
+                            <td>Finales</td>
+                            <td><span class="estado-pendiente">4 posibles</span></td>
+                            <td>Variable</td>
+                        </tr>
+                        <tr>
+                            <td>Tiempo</td>
+                            <td><time datetime="23:00">23:00</time> hrs</td>
+                            <td>Crítico</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">¡Cada decisión afecta el resultado final!</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+
+            <section class="opciones-inicio" aria-labelledby="opciones-title">
+                <h2 id="opciones-title" class="titulo-seccion">¿Listo para comenzar?</h2>
+                <div class="botones-navegacion">
+                    <a href="entrada2.html" class="btn-neon btn-grande" role="button" aria-label="Comenzar la aventura" id="btn-iniciar">
+                        <i class="fas fa-play-circle"></i> Comenzar Aventura
+                    </a>
+                    <a href="#instrucciones" class="btn-neon btn-secundario">
+                        <i class="fas fa-info-circle"></i> Instrucciones
+                    </a>
+                   
+                </div>
+            </section>
+
+            <section class="niveles-info" aria-label="Información de niveles del juego">
+                <h3 class="subtitulo">Estructura de la Aventura:</h3>
+                <div class="grid-niveles">
+                    <article class="nivel-card">
+                        <div class="nivel-header">
+                            <h4><span class="nivel-num">1</span> Cybercafé</h4>
+                        </div>
+                        <div class="nivel-body">
+                            <p>6 pantallas de exploración e introducción</p>
+                            <ul>
+                                <li>Entrada al local</li>
+                                <li>Interacción con NPCs</li>
+                                <li>Primeras pistas</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="nivel-card">
+                        <div class="nivel-header">
+                            <h4><span class="nivel-num">2</span> Red Oculta</h4>
+                        </div>
+                        <div class="nivel-body">
+                            <p>6 pantallas de investigación</p>
+                            <ul>
+                                <li>Descifrado de códigos</li>
+                                <li>Recolección de fragmentos</li>
+                                <li>Enfrentamientos</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="nivel-card">
+                        <div class="nivel-header">
+                            <h4><span class="nivel-num">3</span> Final</h4>
+                        </div>
+                        <div class="nivel-body">
+                            <p>4+ pantallas de desenlace</p>
+                            <ul>
+                                <li>4 finales diferentes</li>
+                                <li>Decisiones críticas</li>
+                                <li>Revelaciones</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Instrucciones (visible en la misma página) -->
+            <section id="instrucciones" class="instrucciones-detalladas" aria-labelledby="instrucciones-title">
+                <h2 id="instrucciones-title" class="titulo-seccion"><i class="fas fa-gamepad"></i> Instrucciones del Juego</h2>
+                <div class="instrucciones-content">
+                    <h3>¿Cómo jugar?</h3>
+                    <p>Este es un juego de <strong>elige tu propia aventura</strong> ambientado en los años 80.</p>
+                    
+                    <table class="tabla-instrucciones">
+                        <tr>
+                            <th scope="row"><i class="fas fa-mouse-pointer"></i></th>
+                            <td>Haz clic en los botones para tomar decisiones</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><i class="fas fa-route"></i></th>
+                            <td>Cada decisión te lleva por un camino diferente</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><i class="fas fa-flag-checkered"></i></th>
+                            <td>Hay 4 finales posibles basados en tus elecciones</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><i class="fas fa-level-up-alt"></i></th>
+                            <td>El juego tiene 3 niveles de dificultad progresiva</td>
+                        </tr>
+                    </table>
+                    
+                    <h3>Objetivo</h3>
+                    <p>Recuperar el <em>Disco Maestro</em> antes de medianoche, tomando decisiones estratégicas que afectarán el desenlace de la historia.</p>
+                    
+                    <div class="consejo">
+                        <h4><i class="fas fa-lightbulb"></i> Consejo</h4>
+                        <p>Toma notas de los códigos y pistas que encuentres. ¡Pueden ser útiles más adelante!</p>
+                    </div>
+                </div>
+                <a href="#" class="btn-neon btn-secundario">
+                    <i class="fas fa-arrow-up"></i> Volver arriba
+                </a>
+            </section>
+
+                      
+                
+        </main>
+
+        <footer class="pie-pagina" role="contentinfo">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sistema</h4>
+                    <p><span class="estado-online"> EN LÍNEA</span> BBS: FusionDigital</p>
+                    <p>User: <kbd>NeoByte</kbd></p>
+                    <p>Hora: <time datetime="23:00">23:00</time></p>
+                </div>
+                 </footer>
+    </div>
+
+    
+</body>
+</html>

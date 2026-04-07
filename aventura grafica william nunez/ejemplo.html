@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo Relative y Absolute</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #e0e0e0;
+    }
+
+    .padre {
+      position: relative; /* Contenedor para absolute */
+      width: 400px;
+      height: 250px;
+      background-color: #f0f0f0;
+      border: 2px solid black;
+      padding: 10px;
+      margin-bottom: 50px;
+    }
+
+    .caja-relative {
+      position: relative;
+      top: 30px;
+      left: 20px;
+      width: 120px;
+      height: 50px;
+      background-color: #4caf50;
+      color: white;
+      text-align: center;
+      line-height: 50px;
+      font-weight: bold;
+    }
+
+    .caja-absolute {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      width: 120px;
+      height: 50px;
+      background-color: #ff5722;
+      color: white;
+      text-align: center;
+      line-height: 50px;
+      font-weight: bold;
+    }
+
+    p {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Ejemplo de Relative y Absolute</h1>
+
+  <div class="padre">
+    <div class="caja-relative">Relative</div>
+    <div class="caja-absolute">Absolute</div>
+    <p>Este párrafo muestra cómo se comportan los elementos alrededor.</p>
+  </div>
+
+  <p>Texto fuera del contenedor para ver la separación y el flujo normal del documento.</p>
+
+</body>
+</html>

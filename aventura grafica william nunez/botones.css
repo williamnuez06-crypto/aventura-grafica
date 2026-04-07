@@ -1,0 +1,11 @@
+#mensaje-juego {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: black;
+    color: lime;
+    padding: 10px;
+    border: 2px solid lime;
+    display: none;
+}

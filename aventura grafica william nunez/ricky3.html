@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hablando con Ricky - Pantalla 3 | Misión en Neón</title>
+    <link rel="stylesheet" href="/diseno.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="./js/main.js" defer></script>
+</head>
+<body class="nivel-1">
+    <div class="container">
+        <header role="banner">
+            <h1><span class="neon-text">CONVERSACIÓN</span> <span class="neon-text-alt">CON RICKY</span></h1>
+            
+            <nav aria-label="Ruta de navegación" class="navegacion-superior">
+                        <a href="inicio1.html" class="btn-pixel">
+                             Inicio
+                        </a>
+                    
+                        <a href="entrada2.html" class="btn-pixel">
+                            Entrada al Cybercafé
+                        </a>
+                    
+                
+            </nav>
+            <br>
+            <p class="breadcrumb-item activo" aria-current="page">
+                        Hablando con Ricky
+                    </p>
+            
+            <div class="info-superior">
+                <div class="info-hora">
+                    <i class="fas fa-clock"></i>
+                    <time datetime="22:35">22:35</time>
+                </div>
+                <div class="info-nivel">
+                    <i class="fas fa-layer-group"></i>
+                    Nivel 1 - Pantalla 3/6
+                </div>
+            </div>
+        </header>
+
+        <main class="contenido-principal">
+            <!-- SECCIÓN 1: DIÁLOGO CON NPC -->
+            <section class="seccion-dialogo" aria-labelledby="dialogo-titulo">
+                <div class="seccion-header">
+                    <h2 id="dialogo-titulo" class="titulo-seccion">
+                        <i class="fas fa-comments"></i> Interacción con NPC
+                    </h2>
+                    <div class="npc-tag">
+                        <span class="npc-tag-text">NPC: Ricky</span>
+                        <span class="npc-tag-tipo">Dueño del Local</span>
+                    </div>
+                </div>
+                
+                <div class="dialogo-container">
+                    <!-- NPC Avatar -->
+                    <div class="npc-avatar-container">
+                        <figure class="npc-figura">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                 alt="Ricky, dueño del cybercafé, hombre de mediana edad con barba y gafas" 
+                                 class="npc-imagen">
+                            <figcaption class="npc-pie">
+                                <strong>RICKY</strong><br>
+                                <em>Ex-programador, dueño desde 1985</em>
+                            </figcaption>
+                        </figure>
+                        
+                        <div class="npc-estadisticas">
+                            <div class="estadistica">
+                                <span class="estadistica-label">Confianza:</span>
+                                <span class="estadistica-valor alta">85%</span>
+                            </div>
+                            <div class="estadistica">
+                                <span class="estadistica-label">Disposición:</span>
+                                <span class="estadistica-valor positiva">Ayudando</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Diálogo -->
+                    <div class="dialogo-contenido">
+                        <div class="dialogo-burbuja">
+                            <div class="dialogo-texto">
+                                <p>"Ey, NeoByte. Me alegra verte, pero estamos en una situación complicada. Ese tipo de la gabardina beige que está en la esquina... llegó hace unos 20 minutos preguntando por 'el hacker del Amiga 500'. Tenía pinta de <strong>SSD</strong>, sabes, esa mirada de funcionario aburrido pero peligroso."</p>
+                                
+                                <p>"Le dije que no te había visto en días, pero no me creyó. Se puso a 'mirar revistas' en la esquina, pero cada 30 segundos mira hacia la puerta. Si buscas privacidad, usa la cabina 3 - el panel trasero está flojo desde la última reparación."</p>
+                                
+                                <div class="dialogo-accion">
+                                    <i class="fas fa-hand-paper"></i>
+                                    <span>Ricky te pasa discretamente un papel doblado bajo el mostrador</span>
+                                </div>
+                            </div>
+                            
+                            <div class="dialogo-nota">
+                                <i class="fas fa-eye"></i>
+                                <span>Ricky baja la voz y mira hacia la esquina donde está el agente</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Elementos observados -->
+                        <div class="dialogo-observaciones">
+                            <h3><i class="fas fa-search"></i> Observaciones durante la conversación:</h3>
+                            <ul class="lista-observaciones">
+                                <li>
+                                    <i class="fas fa-compact-disc"></i>
+                                    <strong>Disco azul visible</strong> en estantería trasera del mostrador
+                                </li>
+                                <li>
+                                    <i class="fas fa-user-secret"></i>
+                                    <strong>Agente SSD</strong> revisa reloj cada 2 minutos (¿esperando algo?)
+                                </li>
+                                <li>
+                                    <i class="fas fa-toolbox"></i>
+                                    <strong>Herramientas</strong> detrás del mostrador podrían ser útiles
+                                </li>
+                                <li>
+                                    <i class="fas fa-door-closed"></i>
+                                    <strong>Cabina 3</strong> tiene luz parpadeante (¿señal?)
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 2: INFORMACIÓN OBTENIDA -->
+            <section class="seccion-informacion" aria-labelledby="info-titulo">
+                <div class="seccion-header">
+                    <h2 id="info-titulo" class="titulo-seccion">
+                        <i class="fas fa-scroll"></i> Información Obtenida
+                    </h2>
+                    <div class="info-alerta">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        CLASIFICADA - CONFIDENCIAL
+                    </div>
+                </div>
+                
+                <div class="informacion-grid">
+                    <!-- Ítem 1 -->
+                    <article class="info-item" role="article">
+                        <header class="info-header">
+                            <div class="info-icono">
+                                <i class="fas fa-key"></i>
+                            </div>
+                            <h3 class="info-titulo">Código del Baño</h3>
+                            <span class="info-importancia alta">ALTA</span>
+                        </header>
+                        <div class="info-contenido">
+                            <p>Papel doblado contiene: "<code>8-0-4-2</code>" con nota: "<em>No usar hasta medianoche. Sistema de emergencia.</em>"</p>
+                            <div class="info-metadata">
+                                <span><i class="fas fa-user"></i> Fuente: Ricky</span>
+                                <span><i class="fas fa-shield-alt"></i> Veracidad: Confirmada</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Ítem 2 -->
+                    <article class="info-item" role="article">
+                        <header class="info-header">
+                            <div class="info-icono">
+                                <i class="fas fa-compact-disc"></i>
+                            </div>
+                            <h3 class="info-titulo">Disco Azul - Fragmento 1</h3>
+                            <span class="info-importancia critica">CRÍTICA</span>
+                        </header>
+                        <div class="info-contenido">
+                            <p>Disco azul sin etiqueta visible en estantería trasera. Posiblemente contiene primer fragmento del código maestro.</p>
+                            <div class="info-metadata">
+                                <span><i class="fas fa-map-marker-alt"></i> Ubicación: Estantería del mostrador</span>
+                                <span><i class="fas fa-exclamation-circle"></i> Riesgo: Agente puede verlo</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Ítem 3 -->
+                    <article class="info-item" role="article">
+                        <header class="info-header">
+                            <div class="info-icono">
+                                <i class="fas fa-user-secret"></i>
+                            </div>
+                            <h3 class="info-titulo">Agente SSD - Perfil</h3>
+                            <span class="info-importancia media">MEDIA</span>
+                        </header>
+                        <div class="info-contenido">
+                            <p>Agente llegó hace 20 minutos. Tiene instrucciones de esperar hasta las 23:00 antes de intervenir directamente.</p>
+                            <div class="info-metadata">
+                                <span><i class="fas fa-clock"></i> Tiempo límite: 23:00 hrs</span>
+                                <span><i class="fas fa-briefcase"></i> Equipo: Maletín con cadena</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Ítem 4 -->
+                    <article class="info-item" role="article">
+                        <header class="info-header">
+                            <div class="info-icono">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h3 class="info-titulo">Cabina 3 - Anomalía</h3>
+                            <span class="info-importancia media">MEDIA</span>
+                        </header>
+                        <div class="info-contenido">
+                            <p>Panel trasero suelto según Ricky. Podría contener acceso a sistemas internos o equipo oculto.</p>
+                            <div class="info-metadata">
+                                <span><i class="fas fa-wrench"></i> Estado: Necesita reparación</span>
+                                <span><i class="fas fa-lightbulb"></i> Luz: Parpadeo irregular</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 3: CONSECUENCIAS -->
+            <section class="seccion-consecuencias" aria-labelledby="consecuencias-titulo">
+                <h2 id="consecuencias-titulo" class="titulo-seccion">
+                    <i class="fas fa-balance-scale"></i> Consecuencias de la Conversación
+                </h2>
+                
+                <div class="consecuencias-grid">
+                    <div class="consecuencia-positiva">
+                        <div class="consecuencia-header">
+                            <i class="fas fa-plus-circle"></i>
+                            <h3>Beneficios Obtenidos</h3>
+                        </div>
+                        <ul class="consecuencia-lista">
+                            <li><i class="fas fa-check"></i> Información crítica sobre agente SSD</li>
+                            <li><i class="fas fa-check"></i> Código de acceso al baño (8-0-4-2)</li>
+                            <li><i class="fas fa-check"></i> Aumento de confianza con Ricky (+25%)</li>
+                            <li><i class="fas fa-check"></i> Identificación de disco azul</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="consecuencia-negativa">
+                        <div class="consecuencia-header">
+                            <i class="fas fa-minus-circle"></i>
+                            <h3>Riesgos Incrementados</h3>
+                        </div>
+                        <ul class="consecuencia-lista">
+                            <li><i class="fas fa-exclamation"></i> Agente alertado de tu presencia</li>
+                            <li><i class="fas fa-exclamation"></i> Ricky ahora está en riesgo</li>
+                            <li><i class="fas fa-exclamation"></i> Tiempo consumido: 5 minutos</li>
+                            <li><i class="fas fa-exclamation"></i> Posible vigilancia aumentada</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="consecuencia-reputacion">
+                        <div class="consecuencia-header">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Estado de Reputación</h3>
+                        </div>
+                        <div class="reputacion-detalle">
+                            <div class="reputacion-bar-container">
+                                <div class="reputacion-bar">
+                                    <div class="reputacion-fill" style="width: 85%"></div>
+                                </div>
+                                <div class="reputacion-texto">
+                                    <span>Confianza con Ricky: <strong>85%</strong></span>
+                                    <span>+25%</span>
+                                </div>
+                            </div>
+                            <p class="reputacion-desc">
+                                <i class="fas fa-info-circle"></i> Alta confianza desbloquea opciones adicionales y ayuda futura
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 4: DECISIONES -->
+            <section class="seccion-decisiones" aria-labelledby="decisiones-titulo">
+                <div class="decisiones-header">
+                    <h2 id="decisiones-titulo" class="titulo-seccion">
+                        <i class="fas fa-crosshairs"></i> ¿Cuál es tu próximo movimiento?
+                    </h2>
+                    <div class="decisiones-contador">
+                        <i class="fas fa-list-ol"></i>
+                        Decisión: <strong>2</strong> de <strong>15</strong>
+                    </div>
+                </div>
+                
+                <div class="instruccion-decision">
+                    <div class="alerta-decision">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <p><strong>¡Atención!</strong> Cada elección define tu camino. Considera el tiempo restante: <time datetime="01:25">01:25</time> hrs</p>
+                    </div>
+                </div>
+                
+                <div class="decisiones-grid">
+                   <!-- ================== Opción 1 ================== -->
+<a href="discoazul7.html" class="decision-opcion opcion-riesgo" role="button" aria-describedby="desc-opcion1">
+
+    <div class="opcion-header">
+        <div class="opcion-icono"><i class="fas fa-hand-paper"></i></div>
+        <div>
+            <h3 class="opcion-titulo">Pedir el Disco Azul</h3>
+            <div class="opcion-subtitulo">Enfrentamiento directo</div>
+        </div>
+        <div class="opcion-tiempo"><i class="fas fa-clock"></i> 3 min</div>
+    </div>
+
+    <p id="desc-opcion1">
+        Pedirle directamente a Ricky el disco azul de la estantería. Rápido pero visible.
+    </p>
+
+    <div class="opcion-riesgos">
+        <span class="riesgo-alto"><i class="fas fa-exclamation-triangle"></i> Alto riesgo</span>
+        <span class="recompensa-alta"><i class="fas fa-trophy"></i> Alta recompensa</span>
+    </div>
+
+    <div class="opcion-footer">
+        <span class="consecuencia-positiva"><i class="fas fa-arrow-up"></i> Obtienes fragmento 1</span>
+        <span class="consecuencia-negativa"><i class="fas fa-arrow-down"></i> Alerta al agente</span>
+    </div>
+
+</a>
+
+<!-- ================== Opción 2 ================== -->
+<a href="ricky3.html" class="decision-opcion opcion-principal" role="button" aria-describedby="desc-opcion2">
+
+    <div class="opcion-header">
+        <div class="opcion-icono"><i class="fas fa-comments"></i></div>
+        <div>
+            <h3 class="opcion-titulo">Hablar con Ricky</h3>
+            <div class="opcion-subtitulo">Posible información vital</div>
+        </div>
+        <div class="opcion-tiempo"><i class="fas fa-clock"></i> 5 min</div>
+    </div>
+
+    <p id="desc-opcion2">
+        El dueño podría tener información vital sobre el agente SSD y pistas ocultas.
+    </p>
+
+    <div class="opcion-riesgos">
+        <span class="riesgo-medio"><i class="fas fa-exclamation-triangle"></i> Posible alerta</span>
+        <span class="recompensa-media"><i class="fas fa-plus-circle"></i> Información confidencial</span>
+    </div>
+
+    <div class="opcion-footer">
+        <span class="consecuencia-positiva"><i class="fas fa-arrow-up"></i> Obtienes pistas</span>
+        <span class="consecuencia-negativa"><i class="fas fa-arrow-down"></i> Riesgo de alerta</span>
+    </div>
+
+</a>
+
+<!-- ================== Opción 3 ================== -->
+<a href="ordenador4.html" class="decision-opcion opcion-principal" role="button" aria-describedby="desc-opcion3">
+
+    <div class="opcion-header">
+        <div class="opcion-icono"><i class="fas fa-terminal"></i></div>
+        <div>
+            <h3 class="opcion-titulo">Ir a tu computadora</h3>
+            <div class="opcion-subtitulo">Mensaje urgente en BBS</div>
+        </div>
+        <div class="opcion-tiempo"><i class="fas fa-clock"></i> 10 min</div>
+    </div>
+
+    <p id="desc-opcion3">
+        Revisar el mensaje urgente en el BBS y buscar a MenteMaestra online.
+    </p>
+
+    <div class="opcion-riesgos">
+        <span class="riesgo-bajo"><i class="fas fa-minus-circle"></i> Tiempo limitado</span>
+        <span class="recompensa-alta"><i class="fas fa-plus-circle"></i> Contacto directo con aliado</span>
+    </div>
+
+    <div class="opcion-footer">
+        <span class="consecuencia-positiva"><i class="fas fa-arrow-up"></i> Comunicación establecida</span>
+        <span class="consecuencia-negativa"><i class="fas fa-arrow-down"></i> Menos tiempo para explorar</span>
+    </div>
+
+</a>
+
+<!-- ================== Opción 4 ================== -->
+<a href="sala5.html" class="decision-opcion opcion-alternativa" role="button" aria-describedby="desc-opcion4">
+
+    <div class="opcion-header">
+        <div class="opcion-icono"><i class="fas fa-search"></i></div>
+        <div>
+            <h3 class="opcion-titulo">Inspeccionar sala</h3>
+            <div class="opcion-subtitulo">Buscar pistas físicas</div>
+        </div>
+        <div class="opcion-tiempo"><i class="fas fa-clock"></i> 15 min</div>
+    </div>
+
+    <p id="desc-opcion4">
+        Buscar pistas físicas: disco azul, documentos, elementos sospechosos.
+    </p>
+
+    <div class="opcion-riesgos">
+        <span class="riesgo-medio"><i class="fas fa-exclamation-triangle"></i> Mayor riesgo de detección</span>
+        <span class="recompensa-alta"><i class="fas fa-plus-circle"></i> Múltiples pistas posibles</span>
+    </div>
+
+    <div class="opcion-footer">
+        <span class="consecuencia-positiva"><i class="fas fa-arrow-up"></i> Encuentras pistas</span>
+        <span class="consecuencia-negativa"><i class="fas fa-arrow-down"></i> Posible alerta</span>
+    </div>
+
+</a>
+
+                  
+                </div>
+                
+                <div class="consejo-estrategico">
+                    <div class="consejo-header">
+                        <i class="fas fa-chess-knight"></i>
+                        <h3>Análisis Táctico Recomendado</h3>
+                    </div>
+                    <div class="consejo-contenido">
+                        <p>La <strong>Cabina 3</strong> ofrece ventaja táctica sin alertar inmediatamente al agente. El <strong>disco azul</strong> es objetivo directo pero riesgoso. El <strong>código del baño</strong> es incógnita total. Considera tu estilo de juego: sigiloso, directo o experimental.</p>
+                        <div class="consejo-recomendacion">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Recomendación: <strong>Investigar primero, actuar después.</strong> Información es poder.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 5: METADATOS TÉCNICOS -->
+            <section class="seccion-metadata" aria-label="Información técnica de la pantalla">
+                <details class="metadata-detalles">
+                    <summary class="metadata-summary">
+                        <i class="fas fa-laptop-code"></i> Metadatos y Estadísticas Técnicas
+                        <span class="metadata-indicador">[Click para expandir]</span>
+                    </summary>
+                    
+                    <div class="metadata-contenido">
+                        <div class="metadata-grid">
+                            <!-- Columna 1 -->
+                            <div class="metadata-col">
+                                <h4><i class="fas fa-code"></i> Estructura HTML</h4>
+                                <div class="etiquetas-lista">
+                                    <code class="etiqueta-tag">&lt;header&gt;</code>
+                                    <code class="etiqueta-tag">&lt;nav&gt;</code>
+                                    <code class="etiqueta-tag">&lt;main&gt;</code>
+                                    <code class="etiqueta-tag">&lt;section&gt;</code>
+                                    <code class="etiqueta-tag">&lt;article&gt;</code>
+                                    <code class="etiqueta-tag">&lt;aside&gt;</code>
+                                    <code class="etiqueta-tag">&lt;figure&gt;</code>
+                                    <code class="etiqueta-tag">&lt;figcaption&gt;</code>
+                                    <code class="etiqueta-tag">&lt;details&gt;</code>
+                                    <code class="etiqueta-tag">&lt;summary&gt;</code>
+                                    <code class="etiqueta-tag">&lt;time&gt;</code>
+                                    <code class="etiqueta-tag">&lt;mark&gt;</code>
+                                    <code class="etiqueta-tag">&lt;abbr&gt;</code>
+                                    <code class="etiqueta-tag">&lt;strong&gt;</code>
+                                    <code class="etiqueta-tag">&lt;em&gt;</code>
+                                </div>
+                            </div>
+                            
+                            <!-- Columna 2 -->
+                            <div class="metadata-col">
+                                <h4><i class="fas fa-chart-bar"></i> Estadísticas de Juego</h4>
+                                <table class="metadata-tabla">
+                                    <tr>
+                                        <th>Métrica</th>
+                                        <th>Valor</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Pantalla actual</td>
+                                        <td>3 de 16</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Decisiones tomadas</td>
+                                        <td>2 de 15</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Tiempo jugado</td>
+                                        <td>05:00 min</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Ítems obtenidos</td>
+                                        <td>3</td>
+                                    </tr>
+                                    <tr>
+                                        <td>NPCs interactuados</td>
+                                        <td>1</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Nivel actual</td>
+                                        <td>1 - Cybercafé</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            
+                            <!-- Columna 3 -->
+                            <div class="metadata-col">
+                                <h4><i class="fas fa-cogs"></i> Mecánicas Implementadas</h4>
+                                <ul class="mecanicas-lista">
+                                    <li><i class="fas fa-user-friends"></i> Sistema de diálogo con NPC</li>
+                                    <li><i class="fas fa-chart-line"></i> Sistema de reputación</li>
+                                    <li><i class="fas fa-balance-scale"></i> Consecuencias visibles</li>
+                                    <li><i class="fas fa-clock"></i> Gestión de tiempo</li>
+                                    <li><i class="fas fa-box-open"></i> Inventario dinámico</li>
+                                    <li><i class="fas fa-exclamation-triangle"></i> Sistema de riesgo/recompensa</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="metadata-nota">
+                            <i class="fas fa-info-circle"></i>
+                            <p><strong>Nota de desarrollo:</strong> Esta pantalla utiliza <mark>HTML5 semántico completo</mark> con 15+ etiquetas diferentes. El diseño es <mark>completamente responsive</mark> y sigue las pautas de accesibilidad WCAG 2.1.</p>
+                        </div>
+                    </div>
+                </details>
+            </section>
+        </main>
+
+        <footer class="pie-pagina" role="contentinfo">
+            <div class="footer-contenido">
+                <!-- Columna 1: Ubicación y estado -->
+                <div class="footer-columna">
+                    <h4 class="footer-titulo">
+                        <i class="fas fa-map-marker-alt"></i> Estado Actual
+                    </h4>
+                    <div class="footer-info">
+                        <div class="footer-item">
+                            <span class="footer-label">Ubicación:</span>
+                            <span class="footer-valor">Mostrador principal</span>
+                        </div>
+                        <div class="footer-item">
+                            <span class="footer-label">Interacción:</span>
+                            <span class="footer-valor activa">En diálogo con Ricky</span>
+                        </div>
+                        <div class="footer-item">
+                            <span class="footer-label">Hora local:</span>
+                            <span class="footer-valor">
+                                <time datetime="22:35">22:35</time> hrs
+                            </span>
+                        </div>
+                        <div class="footer-item">
+                            <span class="footer-label">Tiempo restante:</span>
+                            <span class="footer-valor critico">01:25 hrs</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Columna 2: Inventario -->
+                <div class="footer-columna">
+                    <h4 class="footer-titulo">
+                        <i class="fas fa-backpack"></i> Inventario
+                    </h4>
+                    <ul class="inventario-footer">
+                        <li class="inventario-item">
+                            <i class="fas fa-key"></i>
+                            <span class="item-nombre">Llavero hacker</span>
+                            <span class="item-cantidad">x1</span>
+                        </li>
+                        <li class="inventario-item">
+                            <i class="fas fa-save"></i>
+                            <span class="item-nombre">Disquetera portátil</span>
+                            <span class="item-cantidad">x1</span>
+                        </li>
+                        <li class="inventario-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <span class="item-nombre">Código luces</span>
+                            <span class="item-cantidad">3-1-4-2</span>
+                        </li>
+                        <li class="inventario-item nuevo">
+                            <i class="fas fa-key"></i>
+                            <span class="item-nombre">Código baño</span>
+                            <span class="item-cantidad">8-0-4-2</span>
+                            <span class="nuevo-badge">NUEVO</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 3: Progreso -->
+                <div class="footer-columna">
+                    <h4 class="footer-titulo">
+                        <i class="fas fa-chart-line"></i> Progreso Global
+                    </h4>
+                    <div class="progreso-footer">
+                        <div class="progreso-niveles">
+                            <div class="nivel-item activo">
+                                <div class="nivel-numero">1</div>
+                                <div class="nivel-info">
+                                    <div class="nivel-nombre">Cybercafé</div>
+                                    <div class="nivel-estado">3/6 pantallas</div>
+                                </div>
+                            </div>
+                            <div class="nivel-item">
+                                <div class="nivel-numero">2</div>
+                                <div class="nivel-info">
+                                    <div class="nivel-nombre">Red Oculta</div>
+                                    <div class="nivel-estado">0%</div>
+                                </div>
+                            </div>
+                            <div class="nivel-item">
+                                <div class="nivel-numero">3</div>
+                                <div class="nivel-info">
+                                    <div class="nivel-nombre">Final</div>
+                                    <div class="nivel-estado">0%</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="progreso-estadisticas">
+                            <div class="estadistica-footer">
+                                <span>Pantallas:</span>
+                                <strong>3/16</strong>
+                            </div>
+                            <div class="estadistica-footer">
+                                <span>Decisiones:</span>
+                                <strong>2/15</strong>
+                            </div>
+                            <div class="estadistica-footer">
+                                <span>Finales:</span>
+                                <strong>0/4</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Navegación del footer -->
+            <div class="footer-navegacion">
+                <nav class="nav-footer" aria-label="Navegación del pie de página">
+                    <a href="inicio1.html" class="btn-pixel">
+                        <i class="fas fa-home"></i>
+                        <span>Inicio</span>
+                    </a>
+                    <a href="entrada2.html" class="btn-pixel">
+                        <i class="fas fa-arrow-left"></i>
+                        <span>Anterior</span>
+                    </a>
+                    <a href="#top" class="btn-pixel">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>Arriba</span>
+                    </a>
+                    <span class="nav-info">
+                        <i class="fas fa-save"></i>
+                        Auto-guardado: <time datetime="22:35">22:35</time>
+                    </span>
+                </nav>
+                
+                <div class="footer-copyright">
+                    <p class="copyright-text">
+                        &copy; 1988 Fusión Digital Enterprises | 
+                        <span class="version-text">Versión 1.0 | Pantalla ID: CYB-003</span>
+                    </p>
+                    
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabina 3 - Pantalla 10</title>
+    <link rel="stylesheet" href="/diseno.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="/main.js" defer></script>
+</head>
+<body class="nivel-2">
+    <div class="container">
+        <header role="banner">
+            <h1><span class="neon-text">CABINA</span> <span class="neon-text-alt">3</span></h1>
+            <p class="subtitulo">Nivel 2 - Panel suelto</p>
+        </header>
+
+        <main class="contenido-principal">
+            <section>
+                <div class="cabina-descripcion">
+                    <h2><i class="fas fa-door-closed"></i> Has llegado a la cabina 3</h2>
+                    <p>Como dijo Ricky, el panel trasero está suelto. Detrás hay una <strong>caja fuerte digital</strong> con 3 ranuras para discos.</p>
+                </div>
+                
+                <div class="caja-fuerte">
+                    <div class="ranuras">
+                        <div class="ranura" id="ranura1">
+                            <i class="fas fa-compact-disc"></i>
+                            <span>Azul</span>
+                        </div>
+                        <div class="ranura" id="ranura2">
+                            <i class="fas fa-compact-disc"></i>
+                            <span>Rojo</span>
+                        </div>
+                        <div class="ranura" id="ranura3">
+                            <i class="fas fa-compact-disc"></i>
+                            <span>Verde</span>
+                        </div>
+                    </div>
+                    <p class="instruccion">Coloca los 3 discos en orden correcto</p>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="titulo-seccion"><i class="fas fa-puzzle-piece"></i> Combinar discos</h2>
+                
+                <div class="discos-disponibles">
+                    <div class="disco-item">
+                        <i class="fas fa-compact-disc" style="color: blue;"></i>
+                        <span>Disco Azul</span>
+                        <span class="estado">✓ Obtenido</span>
+                    </div>
+                    <div class="disco-item">
+                        <i class="fas fa-compact-disc" style="color: red;"></i>
+                        <span>Disco Rojo</span>
+                        <span class="estado">✓ Obtenido</span>
+                    </div>
+                    <div class="disco-item">
+                        <i class="fas fa-compact-disc" style="color: green;"></i>
+                        <span>Disco Verde</span>
+                        <span class="estado">✓ Obtenido</span>
+                    </div>
+                </div>
+                
+                <div class="opciones-orden">
+                    <h3>¿En qué orden los colocas?</h3>
+                    
+                    <div class="orden-opciones">
+                        <a href="ordencorrecto12.html" class="btn-pixel">
+                            <span class="orden">A) Azul - Rojo - Verde</span>
+                            <span class="pista">(Orden de obtención)</span>
+                        </a>
+                        
+                        <a href="pantalla12-error.html" class="btn-pixel">
+                            <span class="orden">B) Verde - Azul - Rojo</span>
+                            <span class="pista">(Orden alfabético)</span>
+                        </a>
+                        
+                        <a href="pantalla12-error.html" class="btn-pixel">
+                            <span class="orden">C) Rojo - Verde - Azul</span>
+                            <span class="pista">(Orden inverso)</span>
+                        </a>
+                    </div>
+                    
+                    <div class="pista-orden">
+                        <p><i class="fas fa-lightbulb"></i> <strong>Pista:</strong> Piensa en el orden en que MenteMaestra mencionó los fragmentos.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="tiempo-presion">
+                    <h3><i class="fas fa-clock"></i> Presión</h3>
+                    <p>Escuchas pasos acercándose. ¿Es el agente? Tienes solo <strong>2 minutos</strong> para decidir.</p>
+                </div>
+                
+                <div class="escape-rapido">
+                    <a href="entrada2.html" class="btn-pixel">
+                        <i class="fas fa-running"></i>
+                        Salir rápidamente
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="pie-pagina">
+            <div class="footer-estado">
+                <p><i class="fas fa-layer-group"></i> Nivel 2 iniciado</p>
+                <p><i class="fas fa-user-secret"></i> Agente: Cerca</p>
+                <p><i class="fas fa-clock"></i> 23:15</p>
+            </div>
+            <p class="copyright">Pantalla 10/16 | Nivel 2: Red Oculta</p>
+        </footer>
+    </div>
+</body>
+</html
